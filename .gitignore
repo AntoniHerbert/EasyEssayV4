@@ -1,0 +1,50 @@
+# ========================
+# Node.js / Frontend
+# ========================
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# ========================
+# .NET / Backend
+# ========================
+server/src/**/bin/
+server/src/**/obj/
+server/.vs/
+*.user
+*.suo
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Environment / Secrets
+# ========================
+.env
+.env.local
+.env.*.local
+
+# ========================
+# Docker
+# ========================
+pgdata/
+
+# ========================
+# Logs / Temp
+# ========================
+*.log
+npm-debug.log*
